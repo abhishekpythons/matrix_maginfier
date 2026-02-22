@@ -1,0 +1,14 @@
+[package]
+name = "matrix_maginfier"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.24", features = ["default"] }
+egui = "0.24"
+screenshots = "0.8"
+mouse_position = "0.1"
+
+[[bin]]
+name = "pixel_magnifier"
+path = "src/main.rs"
